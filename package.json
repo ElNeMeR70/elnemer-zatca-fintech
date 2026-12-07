@@ -1,0 +1,29 @@
+{
+  "name": "elnemer-zatca-fintech",
+  "version": "1.0.0",
+  "description": "Zero-dependency Saudi ZATCA Phase-1/2 TLV QR encoder/decoder, MENA/EU IBAN Mod-97 validator, and minor-unit VAT calculator.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "zatca",
+    "e-invoicing",
+    "saudi",
+    "egypt",
+    "fintech",
+    "iban",
+    "tlv",
+    "qr-code",
+    "vat",
+    "elnemer"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com> (https://elnemer-ai.com)",
+  "license": "MIT",
+  "homepage": "https://tools.elnemer-ai.com/dev/api-docs.php",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ElNeMeR70/elnemer-zatca-fintech.git"
+  }
+}
